@@ -2,7 +2,7 @@
 
 Un projet Python permettant de **cacher une image à l'intérieur d'une autre** grâce à la technique de stéganographie par les **bits de poids faible (LSB)**. Réalisé à l'origine dans le cadre d'un projet NSI.
 
-## ✨ Principe de fonctionnement
+## Principe de fonctionnement
 
 Chaque canal de couleur (`R`, `G`, `B`) d'un pixel est codé sur 8 bits (1 octet)[cite: 2, 3, 4]. La modification des 2 derniers bits (bits de poids faible) d'un pixel étant quasi imperceptible à l'œil nu, ce programme utilise la méthode suivante :
 
@@ -19,17 +19,17 @@ Chaque canal de couleur (`R`, `G`, `B`) d'un pixel est codé sur 8 bits (1 octet
 
 > **Note sur les pertes :** Comme seuls les 2 bits de poids fort de l'image cachée sont conservés, l'image décodée présente une perte de qualité (effet de postérisation / réduction du nombre de couleurs visibles), mais reste parfaitement reconnaissable[cite: 6].
 
-## 🖼️ Exemple de résultat
+## Exemple de résultat
 
 | Image principale | Image à cacher | Image générée (cachée) | Image décodée (avec pertes) |
 | :---: | :---: | :---: | :---: |
-| ![Image principale](imageCouleur1.jpg) | ![Image à cacher](imageCouleur2.jpg) | ![Image cachée](image_cachee.jpg) | ![Image décodée](image_decodee.png) |
+| ![Image principale](imageCouleur1.jpg) | ![Image à cacher](imageCouleur2.jpg) | ![Image cachée](image_cachee.png) | ![Image décodée](image_decodee.png) |
 
-## 🛠️ Prérequis et installation
+## Prérequis et installation
 
 Le projet utilise **Python 3** ainsi que les bibliothèques **Pillow** (manipulation d'images) et **Tkinter** (sélection des fichiers via l'explorateur Windows)[cite: 2, 3, 4].
 
 1. Clonez le dépôt :
    ```bash
-   git clone [https://github.com/](https://github.com/)[ton-pseudo]/[nom-du-depot].git
-   cd [nom-du-depot]
+   git clone https://github.com/PacomeBr/Steganographie.git
+   cd Steganographie
